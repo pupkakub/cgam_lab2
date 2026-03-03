@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота №2 - WebGL Interactive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="controls">
+        <button id="clearBtn">Очистити канвас</button>
+        <label>Колір малювання: <input type="color" id="colorPicker" value="#000000"></label>
+        <label>Колір фону: <input type="color" id="bgColorPicker" value="#ffffff"></label>
+        <button id="pointMode">Режим: Точки</button>
+        <button id="triMode">Режим: Трикутник</button>
+        <button id="circleMode">Режим: Круг</button>
+        <span id="status">Поточний режим: Точки</span>
+    </div>
+    <canvas id="glCanvas" width="800" height="600"></canvas>
+
+    <script src="main.js"></script>
+</body>
+</html>
